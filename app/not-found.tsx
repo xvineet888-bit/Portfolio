@@ -1,0 +1,1 @@
+export default function NotFound(){return <main className="wrap detail"><div className="eyebrow">404 / NOT FOUND</div><h1>Wrong turn<em>.</em></h1><a className="primary" href="/">Back home</a></main>}
