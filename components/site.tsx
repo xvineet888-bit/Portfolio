@@ -169,7 +169,7 @@ export default function Site() {
             </div>
 
             <div className="filters" aria-label="Filter projects">
-              {['All', 'AI', 'Web'].map(x => (
+              {['All', 'AI', 'Web', 'Desktop'].map(x => (
                 <button
                   key={x}
                   aria-pressed={filter === x}
@@ -202,7 +202,7 @@ export default function Site() {
                   <div className="project-body">
                     <div className="project-meta">
                       <span>{p.category}</span>
-                      <span>{p.number} / 04</span>
+                      <span>{p.number} / {String(projects.length).padStart(2,'0')}</span>
                     </div>
 
                     <a
@@ -240,6 +240,7 @@ export default function Site() {
                         </a>
                       )}
 
+                      {p.release && <a href={p.release} target="_blank" rel="noreferrer">Windows release <ArrowUpRight size={15}/></a>}
                       <a href={'/projects/' + p.slug}>
                         Case study <ArrowUpRight size={15}/>
                       </a>
