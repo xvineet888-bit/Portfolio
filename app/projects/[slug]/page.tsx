@@ -6,7 +6,7 @@ import {Header,Footer} from '../../../components/site';
 import Visual from '../../../components/visual';
 import type {ReactNode} from 'react';
 export function generateStaticParams(){return projects.map(p=>({slug:p.slug}))}
-export async function generateMetadata({params}:{params:Promise<{slug:string}>}){const {slug}=await params;return {title:projects.find(p=>p.slug===slug)?.name||'Project'}}
+export async function generateMetadata({params}:{params:Promise<{slug:string}>}){const {slug}=await params;return {title:slug==='jarvis'?'JARVIS — AI-Powered Desktop Assistant':projects.find(p=>p.slug===slug)?.name||'Project'}}
 function Chapter({n,title,children}:{n:string;title:string;children:ReactNode}){return <section className="case-chapter" id={'chapter-'+n}><span className="case-number">{n}</span><div className="case-content"><h2>{title}</h2>{children}</div></section>}
 function Points({items}:{items:string[]}){return <ul className="case-points">{items.map(x=><li key={x}>{x}</li>)}</ul>}
 export default async function Page({params}:{params:Promise<{slug:string}>}){

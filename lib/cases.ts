@@ -1,7 +1,7 @@
 export type CaseStudy = { overview:string; problem:string; solution:string; layers:[string,string][]; implementation:[string,string][]; workflow:string; security:string[]; challenges:string[]; limitations:string[]; future:string[]; features:string[]; stack:string[]; note:string; screens?:[string,string][] };
 export const cases:Record<string,CaseStudy> = {
-'jarvis-cinema': {
-overview:'I built Jarvis Cinema to make starting a coding session as simple as asking for the tools I need. The Windows app combines shortcuts, reminders and system information in one place. A separate Vercel website introduces the app and links to the installer.',
+'jarvis': {
+overview:'I built JARVIS to make starting a coding session as simple as asking for the tools I need. The Windows app combines shortcuts, reminders and system information in one place. A separate Vercel website introduces the app and links to the installer.',
 problem:'My first coding shortcut opened VS Code, XAMPP and the projects folder every time. Editing a single file rarely required all three. The original dashboard also put memory graphs and settings ahead of the commands I used most.',
 solution:'I made routines selectable. I can open VS Code directly or pick several tools for a session without changing the saved routine. The home screen gives voice controls priority and moves detailed graphs to the System tab.',
 layers:[['Desktop interface','Tkinter handles navigation, chat and action panels. Pillow renders the artwork and controls.'],['Command handling','Vosk converts speech to text locally after the language model downloads. The command router checks built-in actions and custom shortcuts.'],['Windows integration','Python launches selected applications and reads system metrics through psutil. Windows account encryption protects saved workspace data.']],

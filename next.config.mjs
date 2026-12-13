@@ -35,6 +35,9 @@ const securityHeaders = [
 
 const nextConfig = {
   poweredByHeader: false,
+  async redirects() {
+    return [{ source: '/projects/jarvis-cinema', destination: '/projects/jarvis', permanent: true }];
+  },
   async headers() {
     return [
       {
