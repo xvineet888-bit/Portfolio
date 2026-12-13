@@ -222,13 +222,13 @@ export default function Site() {
                     </div>
 
                     <div className="project-links">
-                      <a
+                      {p.repo && <a
                         href={github + '/' + p.repo}
                         target="_blank"
                         rel="noreferrer"
                       >
                         <Github size={16}/> Source
-                      </a>
+                      </a>}
 
                       {p.live && (
                         <a

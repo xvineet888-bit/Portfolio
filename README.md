@@ -30,9 +30,10 @@ Built with Next.js and TypeScript, the website features detailed project case st
 
 ## Featured Projects
 
-| Project | Description | Source Code |
+| Project | Description | Link |
 |---|---|---|
 | Face Identification System | Computer vision application for image-based and real-time facial identification. | [Repository](https://github.com/xvineet888-bit/Facial-Recognition-System) |
+| CineSoul | Movie discovery by title, mood or plot, with Gemini refinement and browser-local watchlists. | [Live Demo](https://cinesoul-five.vercel.app/) |
 | MealMate | Web platform connecting users with local tiffin providers and home cooks. | [Repository](https://github.com/xvineet888-bit/MealMate) |
 | Smart Attendance Management System | Role-based academic and attendance management platform. | [Repository](https://github.com/xvineet888-bit/Smart-Attendance-Management-System) |
 | FitnessPro | Full-stack fitness management and progress tracking platform. | [Repository](https://github.com/xvineet888-bit/FitnessPro) |
