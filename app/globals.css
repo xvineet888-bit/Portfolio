@@ -170,3 +170,12 @@ body{font-family:'DM Sans','Segoe UI',sans-serif;background:radial-gradient(elli
 .project-art.jarvis-art { aspect-ratio: 1376 / 830; background: #100f15 }
 .project-art.jarvis-art img { object-fit: contain }
 @media(max-width:420px){.filters{max-width:100%;flex-wrap:wrap}.filters button{padding-inline:9px}}
+
+/* FaceNet screenshot - preserve full dashboard */
+.project-art img[src="/projects/faceid-facenet.webp"] {
+    object-fit: contain !important;
+    object-position: center !important;
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+}

@@ -1,5 +1,36 @@
 export type CaseStudy = { overview:string; problem:string; solution:string; layers:[string,string][]; implementation:[string,string][]; workflow:string; security:string[]; challenges:string[]; limitations:string[]; future:string[]; features:string[]; stack:string[]; note:string; screens?:[string,string][] };
 export const cases:Record<string,CaseStudy> = {
+'faceid-facenet': {
+overview:'An advanced open-set face identification system built using FaceNet, MTCNN and PyTorch, extending the original dlib-based application with modern recognition and research capabilities.',
+problem:'Face identification requires reliable recognition of enrolled individuals while rejecting unknown identities under varying image conditions.',
+solution:'MTCNN detects faces, FaceNet generates 512-dimensional normalized embeddings, and cosine-distance matching determines identity using configurable thresholds.',
+layers:[
+['Frontend','Responsive recognition dashboard and analytics interface.'],
+['Backend','Flask manages application routes and recognition workflows.'],
+['Face detection','MTCNN detects and prepares facial images.'],
+['Recognition engine','FaceNet generates normalized facial embeddings using PyTorch.'],
+['Database','SQLite stores identity records and recognition history.'],
+['Research','LFW evaluation and comparative model analysis.']
+],
+implementation:[
+['FaceNet upgrade','Replaced the original dlib pipeline with 512-dimensional FaceNet embeddings.'],
+['Live recognition','OpenCV processes webcam frames for real-time identification.'],
+['Group recognition','Detects and identifies multiple faces in uploaded photographs.'],
+['Open-set matching','Distance thresholds allow unknown identity rejection.'],
+['Research evaluation','Compares dlib, FaceNet and ArcFace using a held-out LFW split.'],
+['Automated testing','All 17 automated tests passed in the development environment.'],
+['Public release','Private biometric records and datasets are excluded from GitHub.']
+],
+workflow:'Image input passes through MTCNN detection, FaceNet embedding extraction and cosine-distance matching. Results are displayed through the dashboard and recorded in recognition history.',
+security:['CSRF protection','Locally generated application secret','Private biometric data excluded from GitHub','Duplicate enrollment detection','Designed for local academic use'],
+challenges:['Balancing recognition accuracy and processing speed','Threshold calibration','Multiple-face recognition','Dataset portability','Biometric privacy'],
+limitations:['Performance depends on image quality','CPU processing speed varies by hardware','LFW features require dataset configuration','No authentication or liveness detection'],
+future:['Liveness detection','Authentication and access control','GPU acceleration','Additional dataset evaluation'],
+features:['Live webcam recognition','Group image recognition','512-dimensional embeddings','Unknown identity rejection','Person management','Recognition history','Analytics dashboard','LFW evaluation','Research demonstration','Model comparison','Backup and restoration'],
+stack:['Python','Flask','PyTorch','FaceNet','MTCNN','OpenCV','SQLite','HTML','CSS','JavaScript'],
+note:'Held-out LFW evaluation: correct known-identity identification rates were 82.55% for dlib, 84.93% for FaceNet and 96.04% for ArcFace. Unknown rejection rates were 88.62%, 89.23% and 98.98%, respectively. FaceNet recorded the lowest average CPU processing time in this experiment. Results are specific to the evaluation protocol.',
+screens:[['dashboard.webp','FaceID - FaceNet dashboard']]
+},
 'jarvis': {
 overview:'I built JARVIS to make starting a coding session as simple as asking for the tools I need. The Windows app combines shortcuts, reminders and system information in one place. A separate Vercel website introduces the app and links to the installer.',
 problem:'My first coding shortcut opened VS Code, XAMPP and the projects folder every time. Editing a single file rarely required all three. The original dashboard also put memory graphs and settings ahead of the commands I used most.',
