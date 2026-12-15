@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vineet Yadav — Full-Stack Developer & Computer Vision</title>
+<meta name="description" content="Explore Vineet Yadav’s web applications, Python tools and computer vision projects, from CineSoul to FaceID.">
+<meta name="theme-color" content="#0d0d0e">
+<script src="theme.js"></script><link rel="icon" href="media/mark.svg"><link rel="stylesheet" href="style.css"><script defer src="projects.js"></script><script defer src="app.js"></script>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+<symbol id="git" viewBox="0 0 24 24"><path d="M9 21v-3c0-1 .3-1.7 1-2.2C6 15.3 3.6 14 3.6 9.6c0-1.3.5-2.5 1.5-3.4-.4-1.4-.3-2.6.2-3.6 1.8.1 3.2.8 4 1.4a13 13 0 0 1 5.4 0c.8-.6 2.2-1.3 4-1.4.5 1 .6 2.2.2 3.6 1 .9 1.5 2.1 1.5 3.4 0 4.4-2.4 5.7-6.4 6.2.7.5 1 1.2 1 2.2v3M9 19c-5 1.4-4-2.7-6.5-2.7"/></symbol>
+<symbol id="spark" viewBox="0 0 40 40"><path stroke="none" fill="currentColor" d="M20 0Q21 19 40 20Q21 21 20 40Q19 21 0 20Q19 19 20 0"/></symbol>
+</svg>
+<header><div class="wrap head">
+<a href="#top" class="mark" aria-label="Vineet Yadav, home">VY<span>.</span></a>
+<nav id="nav"><a href="#top" class="active">Home</a><a href="#work">Work</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<div class="headtools"><button class="theme" aria-label="Switch color theme"></button></div>
+<button id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M2 7h20M2 16h20"/></svg></button>
+</div></header>
+<main>
+<section class="hero wrap" aria-label="Introduction">
+<div class="intro">
+<div class="eyebrow">Full-stack developer</div>
+<h1>Vineet <em>Yadav<span>.</span></em></h1>
+<p>I build full-stack web apps and explore computer vision with Python. I’m looking for opportunities in frontend and backend development.</p>
+<div class="actions"><a class="btn main" href="#work"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>Explore work</a><a class="btn" href="https://github.com/xvineet888-bit" target="_blank" rel="noopener"><svg><use href="#git"/></svg>GitHub</a><a class="btn" href="https://www.linkedin.com/in/vineet18/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7.5 10v7m0-10v.2M11.5 17v-7m0 3a3 3 0 0 1 6 0v4"/></svg>LinkedIn</a></div>
+</div>
+<div class="portrait"><div class="glow"></div><div class="photo"><img src="media/vineet.webp" fetchpriority="high" alt="Vineet Yadav"></div>
+<svg class="orbit" viewBox="0 0 540 560" aria-hidden="true"><ellipse cx="270" cy="288" rx="269" ry="202" transform="rotate(-39 270 288)" stroke-width=".85"/><use href="#spark" x="10" y="339" width="31" height="31"/><use href="#spark" x="475" y="144" width="45" height="45"/></svg>
+<span class="star" aria-hidden="true">✳</span>
+</div>
+</section>
+<section id="work" class="wrap section">
+<div class="title"><h2>Selected <em>work</em></h2><div class="filters" role="group" aria-label="Filter projects"><button aria-pressed="true">All</button><button aria-pressed="false">Web</button><button aria-pressed="false">AI &amp; Vision</button><button aria-pressed="false">Desktop</button></div></div>
+<div class="stage" id="projects"></div>
+<div class="track" id="track" role="group" aria-label="Choose a project"></div>
+<div class="gallerybar"><div class="progress"><i></i></div><button id="prev">Previous</button><button id="next">Next</button></div>
+<details class="directory"><summary>All case studies</summary><div id="allProjects"></div></details>
+</section>
+<section id="about" class="wrap section split">
+<div><div class="eyebrow">About me</div><h2>Hi, I’m <em>Vineet.</em></h2></div>
+<div class="bio"><p>I’m a Computer Science and Engineering student at Galgotias College of Engineering &amp; Technology. I expect to graduate in 2027.</p>
+<p>I like working on both sides of a screen. When a student asks for an attendance correction, I want the form to be easy to use and the database to keep a clear record of who changed what.</p>
+<p>I build web applications with React, Next.js, PHP and SQL. I also work with Python and computer vision. I led a face identification project and later explored how a model can tell when a face is unfamiliar.</p>
+<p>I’m looking for a team where I can contribute to real products, learn through code reviews and take features from the first sketch through testing.</p>
+<div class="facts"><div><strong>300+</strong>LeetCode problems solved</div><div><strong>Hackathons</strong>Smart India Hackathon, 2025<br>GeeksforGeeks, 2023</div></div></div></section>
+<section class="wrap section split" id="skills"><div><div class="eyebrow">Skills</div><h2>My <em>toolkit.</em></h2></div>
+<div class="tools"><h3>Frontend</h3><p>React, Next.js, JavaScript, TypeScript, HTML, CSS</p><h3>Backend &amp; data</h3><p>Python, Flask, Node.js, PHP, MySQL, PostgreSQL, Supabase</p><h3>Computer vision</h3><p>PyTorch, FaceNet, MTCNN, dlib, OpenCV</p><h3>Development tools</h3><p>Git, GitHub, VS Code, XAMPP, Vercel</p></div></section>
+<footer class="section wrap" id="contact"><div class="eyebrow">Contact</div><h2>Let’s <em>talk.</em></h2>
+<p>Have a role or project in mind? Send me a message on LinkedIn.</p>
+<div class="actions"><a class="btn" href="https://github.com/xvineet888-bit" target="_blank" rel="noopener"><svg><use href="#git"/></svg>GitHub</a><a class="btn main" href="https://www.linkedin.com/in/vineet18/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7.5 10v7m0-10v.2M11.5 17v-7m0 3a3 3 0 0 1 6 0v4"/></svg>LinkedIn</a></div>
+<div class="foot"><span>© Vineet Yadav</span><a href="#top">Back to top</a></div></footer>
+</main>
+</body></html>

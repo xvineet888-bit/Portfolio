@@ -1,157 +1,35 @@
-# Vineet Yadav — Developer Portfolio
+# Vineet Yadav · Portfolio
 
-[![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-6C63FF?style=for-the-badge&logo=vercel&logoColor=white)](https://vineet-portfolio-two.vercel.app/)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+[Live portfolio](https://vineet-portfolio-two.vercel.app/) · [GitHub](https://github.com/xvineet888-bit) · [LinkedIn](https://www.linkedin.com/in/vineet18/)
 
-## Overview
+My work in full-stack development, Python and computer vision. The site includes seven case studies with architecture, implementation decisions, experiments and limitations.
 
-A modern, responsive personal developer portfolio showcasing my work in full-stack development, Python, artificial intelligence and computer vision.
+## Selected work
 
-Built with Next.js and TypeScript, the website features detailed project case studies, interactive animations, a custom responsive interface and persistent dark and light themes.
+- [CineSoul](https://vineet-portfolio-two.vercel.app/projects/cinesoul/) explores movie recommendations by mood.
+- [FaceID](https://vineet-portfolio-two.vercel.app/projects/faceid-facenet/) compares three recognition pipelines on a held-out image set.
+- [MealMate](https://vineet-portfolio-two.vercel.app/projects/mealmate/) compares tiffin services and in-home cooking.
+- [Jarvis Cinema](https://vineet-portfolio-two.vercel.app/projects/jarvis/) handles local voice commands on Windows.
+- [Smart Attendance](https://vineet-portfolio-two.vercel.app/projects/smart-attendance/) covers live check-ins, corrections and eligibility.
+- [Face Identification](https://vineet-portfolio-two.vercel.app/projects/face-identification/) uses dlib for webcam and image recognition.
+- [FitnessPro](https://vineet-portfolio-two.vercel.app/projects/fitnesspro/) tracks workouts, meals and progress.
 
-**Live Website:** [vineet-portfolio-two.vercel.app](https://vineet-portfolio-two.vercel.app/)
+## Local preview
 
-## Features
+Serve the static files from the repository root with Python 3.
 
-- Modern, responsive user interface
-- Persistent dark and light themes
-- Animated circular portrait with orbiting satellites
-- Interactive project category filtering
-- Dedicated project case study pages
-- Custom project artwork and visual presentations
-- Responsive navigation and mobile layouts
-- GitHub, LinkedIn and email integration
-- SEO metadata, sitemap and robots.txt
-- Static page generation for optimized delivery
-- Reduced-motion accessibility support
-- Production security headers
-
-## Featured Projects
-
-| Project | Description | Link |
-|---|---|---|
-| Face Identification System | Computer vision application for image-based and real-time facial identification. | [Repository](https://github.com/xvineet888-bit/Facial-Recognition-System) |
-| CineSoul | AI-assisted film discovery by mood, title or plot. Personalised picks explain each match, with cast details and trailers a click away. | [Live Demo](https://cinesoul-five.vercel.app/) |
-| JARVIS | AI-powered Windows assistant with selectable app routines, reminders and local speech recognition. | [Website](https://jarvis-cinema-site.vercel.app/) · [Source](https://github.com/xvineet888-bit/JARVIS) · [Windows preview](https://github.com/xvineet888-bit/JARVIS/releases/tag/v4.1.0-rc3) |
-| MealMate | Web platform connecting users with local tiffin providers and home cooks. | [Repository](https://github.com/xvineet888-bit/MealMate) |
-| Smart Attendance Management System | Role-based academic and attendance management platform. | [Repository](https://github.com/xvineet888-bit/Smart-Attendance-Management-System) |
-| FitnessPro | Full-stack fitness management and progress tracking platform. | [Repository](https://github.com/xvineet888-bit/FitnessPro) |
-
-Each project includes a detailed case study covering its objectives, architecture, technical implementation, security considerations, challenges and future improvements.
-
-## Technology Stack
-
-| Technology | Purpose |
-|---|---|
-| Next.js 15 | Application framework and static generation |
-| React | Component-based user interface |
-| TypeScript | Type-safe application development |
-| CSS3 | Responsive styling and custom animations |
-| Lucide React | Interface icons |
-| Google Fonts | Typography |
-| Git & GitHub | Version control and source code management |
-| Vercel | Production hosting and deployment |
-
-## Project Structure
-
-```text
-Portfolio/
-├── app/
-│   ├── projects/
-│   ├── globals.css
-│   ├── layout.tsx
-│   └── page.tsx
-├── components/
-│   ├── site.tsx
-│   └── visual.tsx
-├── lib/
-│   └── data.ts
-├── public/
-├── .gitignore
-├── next.config.mjs
-├── package.json
-├── package-lock.json
-├── tsconfig.json
-└── README.md
+```sh
+python -m http.server 8000 --directory dist
 ```
 
-## Getting Started
+Open [localhost:8000](http://localhost:8000/). The site uses plain HTML, CSS and JavaScript with locally hosted fonts.
 
-### Prerequisites
+## Editing and deployment
 
-- Node.js 20 or later
-- npm
-- Git
+Edit the homepage in `dist/index.html` and the gallery in `dist/projects.js`. The case studies use `source/original.json`, `source/studies.mjs` and the template in `source/build.mjs`. After editing the studies, regenerate their HTML with Node 22.12 or newer.
 
-### Installation
-
-```bash
-git clone https://github.com/xvineet888-bit/Portfolio.git
-cd Portfolio
-npm ci
-npm run dev
+```sh
+node source/build.mjs
 ```
 
-Open `http://localhost:3000` in your browser.
-
-### Production Build
-
-```bash
-npm run build
-npm run start
-```
-
-### TypeScript Validation
-
-```bash
-npm run typecheck
-```
-
-## Security & Privacy
-
-The portfolio incorporates several security and privacy measures:
-
-- Content Security Policy (CSP)
-- Clickjacking protection
-- MIME-sniffing protection
-- Strict referrer policy
-- Restricted camera, microphone and geolocation permissions
-- HTTPS and HSTS through Vercel
-- Removal of the framework identification header
-- Dependency vulnerability auditing
-- No database credentials or API keys required
-- No server-side contact form or authentication system
-
-The production build and security headers were verified during deployment. The dependency audit reported zero known vulnerabilities at the time of release.
-
-The Content Security Policy permits inline scripts and styles for compatibility with the existing interface.
-
-## Performance & Design
-
-The portfolio uses static page generation, custom CSS animations and a lightweight component architecture to minimize unnecessary dependencies.
-
-Project artwork is used for visual presentation and does not represent measured application performance or actual screenshots unless identified as such.
-
-The website supports desktop, tablet and mobile layouts, with persistent theme preferences and reduced-motion support.
-
-## Deployment
-
-The portfolio is deployed on Vercel using the Hobby plan, with GitHub integration for continuous deployment.
-
-No paid APIs, database services or additional backend infrastructure are required.
-
-**Production URL:** https://vineet-portfolio-two.vercel.app/
-
-## Connect With Me
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=vercel&logoColor=white)](https://vineet-portfolio-two.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vineet18/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xvineet888-bit)
-
----
-
-Designed and developed by **Vineet Yadav**.
-
-*Building thoughtful software and exploring what's possible with artificial intelligence.*
+Commit the generated pages along with the source. Vercel serves the checked-in `dist` directory using `vercel.json`. The theme preference is saved in the visitor's browser.
